@@ -28,7 +28,6 @@ The project is a showcase of **motion design + front-end engineering discipline*
 | **Typography** | Geometric sans-serif. Massive headings with ultra-tight tracking (`-0.05em`), highly legible body text |
 | **Contrast** | High-contrast white / off-white type on black |
 | **Borders** | Ultra-thin, subtle dividers (`border-white/10`) separating sections and grid items |
-| **No** | ❌ Neobrutalism · ❌ Glassmorphism — strictly avoided |
 
 ---
 
